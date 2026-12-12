@@ -254,6 +254,9 @@
   }
   .tarifa .importe span { font-size: 0.55em; vertical-align: 0.42em; margin-left: 0.05em; }
   .tarifa .por { margin: 0.5rem 0 0; color: var(--gris-texto); font-size: var(--t-nota); }
+  .precios .regular { margin-top: clamp(3.5rem, 10vw, 5.5rem); }
+  .precios .puente { font-size: var(--t-nota); color: var(--gris-texto); margin: 0 0 0.75rem; text-align: left; hyphens: manual; }
+  .precios .regular h2 { margin-bottom: 2.75rem; }
   .precios .nota { max-width: 34em; }
   .precios .nota strong { font-weight: 500; }
 
@@ -270,8 +273,6 @@
     font-size: var(--t-nota);
     color: var(--gris-texto);
   }
-  .sueltas h2 { font-size: var(--t-titulo); margin-bottom: 2rem; }
-  .sueltas .tarifas { margin-bottom: 0; }
   .foto-silueta { max-width: var(--ancho); margin: 0 auto; }
   .foto-silueta img { width: 100%; }
 
@@ -383,24 +384,41 @@
 <!-- ============ PRECIOS ============ -->
 <section class="precios">
   <div class="marco">
-    <h2>Precios del Estudio</h2>
-    <p class="modalidad">En modalidad regular</p>
+    <h2>Precio por sesión</h2>
+    <p class="modalidad">Bajo disponibilidad de agenda</p>
     <ul class="tarifas">
       <li class="tarifa">
         <p class="tipo">Individual</p>
-        <p class="importe">52<span>€</span></p>
+        <p class="importe">60<span>€</span></p>
         <p class="por">por sesión</p>
       </li>
       <li class="tarifa">
         <p class="tipo">Compartida</p>
-        <p class="importe">32<span>€</span></p>
+        <p class="importe">40<span>€</span></p>
         <p class="por">por sesión</p>
       </li>
     </ul>
-    <div class="nota">
-      <p>En ambos casos la mensualidad a pagar está en relación a las semanas que tenga cada mes. Variando generalmente entre tres y cinco semanas.</p>
-      <p>Para saber el importe a abonar ese mes deberá multiplicar el importe del precio de las sesiones a la semana que va a coger por las semanas del mes en curso.</p>
-      <p><strong>La duración de las sesiones es de 55 minutos.</strong></p>
+
+    <div class="regular">
+      <p class="puente">Si su práctica es una prioridad, también está disponible:</p>
+      <h2>Modalidad regular</h2>
+      <ul class="tarifas">
+        <li class="tarifa">
+          <p class="tipo">Individual</p>
+          <p class="importe">52<span>€</span></p>
+          <p class="por">por sesión</p>
+        </li>
+        <li class="tarifa">
+          <p class="tipo">Compartida</p>
+          <p class="importe">32<span>€</span></p>
+          <p class="por">por sesión</p>
+        </li>
+      </ul>
+      <div class="nota">
+        <p>La mensualidad a pagar está en relación a las semanas que tenga cada mes. Variando generalmente entre tres y cinco semanas.</p>
+        <p>Para saber el importe a abonar ese mes deberá multiplicar el precio de la sesión (individual o compartida) por las sesiones semanales que tenga y por las semanas del mes en curso.</p>
+        <p><strong>La duración de las sesiones es de 55 minutos.</strong></p>
+      </div>
     </div>
   </div>
 </section>
@@ -411,26 +429,10 @@
     <h2>Condiciones del Estudio</h2>
     <p class="subtitulo">Modalidad regular</p>
     <p>En esta modalidad no se podrá hacer cambio de hora de la sesión si no avisa con 48h de antelación. Estando siempre sujeto para dicho cambio a la disponibilidad de la agenda del Estudio dentro del mes en curso, y no pudiendo pasarse a otro mes. En ningún caso se devolverá el importe de la sesión a la que no asista. A cambio el Estudio se compromete a reservarle el día y la hora que usted haya concertado para todo el mes.</p>
-    <p>En el caso de que no pueda asistir a la totalidad del mes el precio será el de sesiones sueltas (véase esa opción en "Sesiones no Regulares"). No pudiendo acogerse más de un mes a no venir en su totalidad. En este caso perderá su día y hora y volverá a estar sujeto a la disponibilidad de la agenda del Estudio. (En ambos casos el importe se pagará al inicio de cada mes)</p>
+    <p>El abono del total deberá realizarse en los cinco primeros días del mes. Si no, perderá su día y hora y volverá a estar sujeto a la disponibilidad de la agenda del Estudio.</p>
 
-    <p class="aviso">Si por motivos de fuerza mayor el Estudio no pudiera dar las sesiones se le devolverá el importe de las no recibidas o podrá recuperarlas en los meses siguientes si así lo desea.</p>
+    <p class="aviso">Si por motivos de fuerza mayor el Estudio no pudiera dar las sesiones se le devolverá el importe de las no recibidas.</p>
 
-    <div class="sueltas">
-      <p class="etiqueta">También disponible</p>
-      <h2>Sesiones no regulares</h2>
-      <ul class="tarifas">
-        <li class="tarifa">
-          <p class="tipo">Individual</p>
-          <p class="importe">58<span>€</span></p>
-          <p class="por">por sesión</p>
-        </li>
-        <li class="tarifa">
-          <p class="tipo">Compartida</p>
-          <p class="importe">38<span>€</span></p>
-          <p class="por">por sesión</p>
-        </li>
-      </ul>
-    </div>
   </div>
   <div class="foto-silueta">
     <img src="img/silueta.jpg" width="666" height="924" alt="Silueta de una alumna estirándose sobre el reformer, a contraluz, frente a la ventana del Estudio.">
